@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07152f">
+  <link rel="icon" type="image/svg+xml" href="YAS.svg">
+  <meta name="description" content="Yoltic Alberto Sánchez — Ingeniero Químico Metalúrgico enfocado en calidad, manufactura y mejora de procesos.">
+  <title>Yoltic Alberto Sánchez | Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Yoltic Sánchez, inicio">
+      <span class="brand-mark">YS</span><span>Yoltic Sánchez</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#home" data-i18n="nav.home">Inicio</a>
+      <a href="#profile" data-i18n="nav.profile">Perfil</a>
+      <a href="#experience" data-i18n="nav.experience">Experiencia</a>
+      <a href="#achievements" data-i18n="nav.achievements">Logros</a>
+      <a href="#projects" data-i18n="nav.projects">Proyectos</a>
+      <a href="#education" data-i18n="nav.education">Educación</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#languages" data-i18n="nav.languages">Idiomas</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="language-switch" aria-label="Seleccionar idioma">
+        <button class="lang-btn active" data-lang="es" aria-pressed="true">ES</button>
+        <button class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <div class="contact-menu">
+        <a class="contact-menu-button" href="#contact" data-i18n="nav.contact">Contacto <span aria-hidden="true">⌄</span></a>
+      </div>
+      <div class="cv-dropdown" data-dropdown>
+        <button class="cv-button dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+          <span class="cv-download-icon" aria-hidden="true"><svg class="download-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16"/></svg></span>
+          <span data-i18n="nav.cv">Descargar CV</span>
+          <span class="dropdown-chevron" aria-hidden="true">⌄</span>
+        </button>
+        <div class="cv-dropdown-menu document-dropdown-menu" role="menu">
+          <a role="menuitem" data-document-language="es" href="assets/documents/CV-Yoltic-Sanchez-2026-ES.pdf" download>
+            <span class="pdf-file-icon" aria-hidden="true">PDF</span>
+            <span><strong>CV</strong><small>CV Yoltic Sánchez 2026 (esp).pdf</small></span>
+          </a>
+          <a role="menuitem" data-document-language="es" href="assets/documents/Carta-Yoltic-Sanchez-2026-ES.pdf" download>
+            <span class="pdf-file-icon" aria-hidden="true">PDF</span>
+            <span><strong>Carta</strong><small>Carta - Yoltic Sánchez 2026 (esp).pdf</small></span>
+          </a>
+          <a role="menuitem" data-document-language="en" href="assets/documents/CV-Yoltic-Sanchez-2026-EN.pdf" download>
+            <span class="pdf-file-icon" aria-hidden="true">PDF</span>
+            <span><strong>Resume</strong><small>CV Yoltic Sánchez 2026 (eng).pdf</small></span>
+          </a>
+          <a role="menuitem" data-document-language="en" href="assets/documents/Carta-Yoltic-Sanchez-2026-EN.pdf" download>
+            <span class="pdf-file-icon" aria-hidden="true">PDF</span>
+            <span><strong>Cover letter</strong><small>Cover Letter - Yoltic Sánchez 2026.pdf</small></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+<section class="hero" id="home">
+      <div class="hero-dots dots-left" aria-hidden="true"></div>
+      <div class="hero-dots dots-right" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="role-pill"><span class="green-dot"></span><span data-i18n="hero.role">Yoltic Alberto Sánchez · Ingeniero Químico Metalúrgico</span></div>
+          <h1><span data-i18n="hero.title1">Ingeniero JR –</span><span class="accent-line" data-i18n="hero.title2">Calidad e Ingeniería de Procesos</span></h1>
+          <p class="hero-description" data-i18n="hero.description">I.Q.M con experiencia en control de calidad, supervisión de producción, metrología y optimización de procesos. Enfocado en manufactura, análisis de materiales y mejora continua.</p>
+          <div class="hero-actions">
+            <a class="primary-cta" href="#contact"><span data-i18n="hero.cta">Escríbeme</span><span class="arrow">→</span></a>
+            <!-- [PLACEHOLDER: confirma o reemplaza tu URL de LinkedIn] -->
+            <a class="linkedin-cta" href="https://www.linkedin.com/in/yoltic-sanchez/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="assets/linkedin.png" alt="LinkedIn" class="linkedin-logo"></a>
+          </div>
+          <div class="hero-meta">
+            <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m8 12 2.5 2.5L16.5 8.5"/></svg><span data-i18n="hero.specialty1">Control de calidad y metrología</span></span>
+            <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg><span data-i18n="hero.specialty2">Manufactura y mejora de procesos</span></span>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Retrato y áreas de especialización">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="portrait-ring">
+            <!-- [PLACEHOLDER: sustituye assets/portrait.jpg por tu fotografía profesional] -->
+            <img src="assets/portrait.jpg" alt="Retrato profesional de Yoltic Alberto Sánchez" onerror="this.style.display='none';this.nextElementSibling.hidden=false">
+            <div class="portrait-placeholder" hidden><strong>YS</strong><small>CHEMICAL-METALLURGICAL ENGINEER</small></div>
+          </div>
+          <div class="floating-pill top-metric"><i></i><span data-i18n="hero.metric1">Open to work</span></div>
+          <div class="floating-pill pill-analytics"><i></i><span data-i18n="hero.badge1">Quality Engineering</span></div>
+          <div class="floating-pill pill-hrbp"><i></i><span data-i18n="hero.badge2">Metrology &amp; GD&amp;T</span></div>
+          <div class="floating-pill pill-workforce"><i></i><span data-i18n="hero.badge3">Resolución de problemas</span></div>
+          <div class="location-card"><img class="location-thumb" src="assets/cdmx.jpg" alt="Monumento del Ángel de la Independencia en Ciudad de México"><span><strong data-i18n="hero.cardtitle">México</strong><small data-i18n="hero.cardsub">Disponibilidad para reubicación</small></span></div>
+          <div class="sparkle" aria-hidden="true">✳</div>
+        </div>
+      </div>
+      
+    </section>
+
+    <section class="software-marquee" aria-label="Software y herramientas">
+      <div class="software-marquee__viewport">
+        <div class="software-marquee__track">
+          <div class="software-marquee__group">
+          <span class="software-logo" title="ProCAST"><img src="assets/procast-logo.png" alt="ProCAST" loading="eager"></span>
+          <span class="software-logo" title="Python"><img src="assets/python-logo.webp" alt="Python" loading="eager"></span>
+          <span class="software-logo" title="Power BI"><img src="assets/powerbi-logo.webp" alt="Power BI" loading="eager"></span>
+          <span class="software-logo" title="Visual Studio Code"><img src="assets/vscode-logo.webp" alt="Visual Studio Code" loading="eager"></span>
+          <span class="software-logo" title="ABB"><img src="assets/abb-logo.webp" alt="ABB" loading="eager"></span>
+          <span class="software-logo" title="ANSYS"><img src="assets/ansys-logo.webp" alt="ANSYS" loading="eager"></span>
+          <span class="software-logo" title="Minitab"><img src="assets/minitab-logo.webp" alt="Minitab" loading="eager"></span>
+          <span class="software-logo" title="Claude"><img src="assets/claude-logo.webp" alt="Claude" loading="eager"></span>
+          <span class="software-logo" title="ChatGPT"><img src="assets/chatgpt-logo.png" alt="ChatGPT" loading="eager"></span>
+          <span class="software-logo" title="Autodesk Fusion 360"><img src="assets/fusion360-logo.webp" alt="Autodesk Fusion 360" loading="eager"></span>
+          <span class="software-logo" title="SOLIDWORKS"><img src="assets/solidworks-logo.webp" alt="SOLIDWORKS" loading="eager"></span>
+          </div>
+          <div class="software-marquee__group" aria-hidden="true">
+          <span class="software-logo" aria-hidden="true"><img src="assets/procast-logo.png" alt="" loading="eager"></span>
+          <span class="software-logo" aria-hidden="true"><img src="assets/python-logo.webp" alt="" loading="eager"></span>
+          <span class="software-logo" aria-hidden="true"><img src="assets/powerbi-logo.webp" alt="" loading="eager"></span>
+          <span class="software-logo" aria-hidden="true"><img src="assets/vscode-logo.webp" alt="" loading="eager"></span>
+          <span class="software-logo" aria-hidden="true"><img src="assets/abb-logo.webp" alt="" loading="eager"></span>
+          <span class="software-logo" aria-hidden="true"><img src="assets/ansys-logo.webp" alt="" loading="eager"></span>
+          <span class="software-logo" aria-hidden="true"><img src="assets/minitab-logo.webp" alt="" loading="eager"></span>
+          <span class="software-logo" aria-hidden="true"><img src="assets/claude-logo.webp" alt="" loading="eager"></span>
+          <span class="software-logo" aria-hidden="true"><img src="assets/chatgpt-logo.png" alt="" loading="eager"></span>
+          <span class="software-logo" aria-hidden="true"><img src="assets/fusion360-logo.webp" alt="" loading="eager"></span>
+          <span class="software-logo" aria-hidden="true"><img src="assets/solidworks-logo.webp" alt="" loading="eager"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section profile-section" id="profile">
+      <div class="container">
+        <div class="section-heading"><div><span class="eyebrow" data-i18n="profile.eyebrow">— PERFIL</span><h2 data-i18n="profile.title">Perfil profesional.</h2><p data-i18n="profile.text">Ingeniero Químico Metalúrgico Jr con experiencia funcionando como supervisión de producción y control de calidad. Toma de desiciones basada en mejora continua y analisis situacional dando como resultados incrementos en las producciones y calidad de productos. Formación en metalurgia fisica, caracterización de materiales e ingenieria de procesos, con conocimientos en Core Tools, GD&T, sistemas de gestión de calidad y análisis estadístico, con enfoque analítico y orientado a la resolución de problemas y la eficiencia en procesos de manufactura.</p></div></div>
+        <div class="profile-facts">
+          <article><span>01</span><strong data-i18n="profile.f1">Calidad y metrología</strong><p data-i18n="profile.d1">Inspección dimensional, tolerancias y lectura de planos técnicos.</p></article>
+          <article><span>02</span><strong data-i18n="profile.f2">Manufactura</strong><p data-i18n="profile.d2">Supervisión de producción, control operativo y mejora continua.</p></article>
+          <article><span>03</span><strong data-i18n="profile.f3">Materiales</strong><p data-i18n="profile.d3">Fundamentos de metalurgia, laboratorio y caracterización.</p></article>
+        </div>
+      </div>
+    </section>
+
+<section class="section experience-section" id="experience">
+  <div class="container">
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow" data-i18n="experience.eyebrow">— EXPERIENCIA</span>
+        <h2 data-i18n="experience.title">Experiencia profesional.</h2>
+        <p data-i18n="experience.subtitle">Trayectoria en producción, calidad, formulación y operación industrial.</p>
+      </div>
+    </div>
+
+    <div class="experience-cards">
+      <article class="experience-feature experience-jrg">
+        <div class="experience-brand-panel">
+          <span class="experience-brand-mark">JRG</span>
+          <span class="experience-brand-caption" data-i18n="experience.jrg.panel">OPERACIONES INDUSTRIALES</span>
+        </div>
+        <div class="experience-content">
+          <div class="experience-meta"><time>Mar 2026 — Sep 2026</time><span class="experience-type" data-i18n="experience.role1type">Producción · Operaciones</span></div>
+          <h3 data-i18n="experience.role1">Supervisor de Producción</h3>
+          <h4>JRG Comercial (DIMEXA)</h4>
+          <p class="experience-summary" data-i18n="experience.role1summary">Supervisión de áreas operativas y coordinación de personal para asegurar la continuidad de las actividades de producción.</p>
+          <ul class="experience-bullets">
+            <li data-i18n="experience.role1b1">Supervisión de 8 áreas operativas y coordinación de un equipo de hasta 60 colaboradores.</li>
+            <li data-i18n="experience.role1b2">Contribución al incremento de 40 % en producción y 80 % en productividad mediante optimización operativa, coordinación de personal y seguimiento de indicadores.</li>
+            <li data-i18n="experience.role1b3">Coordinación de procesos de trituración, compactación, secado y deslacado de materiales.</li>
+            <li data-i18n="experience.role1b4">Supervisión y operación de grúas Terex, excavadoras Sennebogen, plataformas elevadoras, montacargas y equipos de soldadura y oxicorte.</li>
+          </ul>
+          <div class="experience-tags"><span>Supervisión operativa</span><span>KPI</span><span>Mejora de procesos</span><span>Maquinaria industrial</span></div>
+        </div>
+      </article>
+
+      <article class="experience-feature experience-colorking">
+        <div class="experience-brand-panel">
+          <span class="experience-brand-mark">CK</span>
+          <span class="experience-brand-caption" data-i18n="experience.ck.panel">CALIDAD · MANUFACTURA</span>
+        </div>
+        <div class="experience-content">
+          <div class="experience-meta"><time>Jun 2025 — Dic 2025</time><span class="experience-type" data-i18n="experience.role2type">Calidad · Inocuidad</span></div>
+          <h3 data-i18n="experience.role2">Ingeniero de Calidad</h3>
+          <h4>Color King</h4>
+          <p class="experience-summary" data-i18n="experience.role2summary">Supervisión de procesos productivos, control de calidad y seguimiento de condiciones de inocuidad.</p>
+          <ul class="experience-bullets">
+            <li data-i18n="experience.role2b1">Supervisión de procesos productivos y control de calidad de productos.</li>
+            <li data-i18n="experience.role2b2">Coordinación de 20 colaboradores distribuidos en 4 áreas.</li>
+            <li data-i18n="experience.role2b3">Implementación y seguimiento de Buenas Prácticas de Manufactura.</li>
+            <li data-i18n="experience.role2b4">Desarrollo y formulación de sabores y esencias conforme a requisitos de calidad e inocuidad.</li>
+            <li data-i18n="experience.role2b5">Seguimiento de parámetros de calidad y condiciones de inocuidad durante la producción.</li>
+          </ul>
+          <div class="experience-tags"><span>Control de calidad</span><span>BPM</span><span>Formulación</span><span>Inocuidad</span></div>
+        </div>
+      </article>
+
+      <article class="experience-feature experience-damiano">
+        <div class="experience-brand-panel">
+          <span class="experience-brand-mark">DC</span>
+          <span class="experience-brand-caption" data-i18n="experience.dc.panel">FORMULACIÓN · QUÍMICA</span>
+        </div>
+        <div class="experience-content">
+          <div class="experience-meta"><time>Abr 2023 — Jun 2025</time><span class="experience-type" data-i18n="experience.role3type">Química · Calidad</span></div>
+          <h3 data-i18n="experience.role3">Químico</h3>
+          <h4>Damiano Coltelli</h4>
+          <p class="experience-summary" data-i18n="experience.role3summary">Desarrollo de formulaciones y control de calidad de materias primas y productos terminados.</p>
+          <ul class="experience-bullets">
+            <li data-i18n="experience.role3b1">Desarrollo y ajuste de formulaciones de productos.</li>
+            <li data-i18n="experience.role3b2">Control de calidad de materias primas y productos terminados.</li>
+            <li data-i18n="experience.role3b3">Seguimiento de parámetros de calidad durante el proceso productivo.</li>
+            <li data-i18n="experience.role3b4">Supervisión de condiciones de inocuidad y prevención de contaminación.</li>
+          </ul>
+          <div class="experience-tags"><span>Formulación</span><span>Materias primas</span><span>Producto terminado</span><span>Control de proceso</span></div>
+        </div>
+      </article>
+
+      <article class="experience-feature experience-rivera">
+        <div class="experience-brand-panel">
+          <span class="experience-brand-mark">CR</span>
+          <span class="experience-brand-caption" data-i18n="experience.cr.panel">PRODUCCIÓN · MAQUINARIA</span>
+        </div>
+        <div class="experience-content">
+          <div class="experience-meta"><time>Feb 2016 — Ago 2016</time><span class="experience-type" data-i18n="experience.role4type">Operación · Manufactura</span></div>
+          <h3 data-i18n="experience.role4">Operador de Máquina</h3>
+          <h4>Colchones Rivera</h4>
+          <p class="experience-summary" data-i18n="experience.role4summary">Operación de maquinaria industrial y preparación de materias primas para la fabricación de colchones.</p>
+          <ul class="experience-bullets">
+            <li data-i18n="experience.role4b1">Operación de maquinaria industrial para la fabricación de colchones.</li>
+            <li data-i18n="experience.role4b2">Manejo de cosedora industrial, compresor y engrapadora neumática.</li>
+            <li data-i18n="experience.role4b3">Preparación y manejo de materias primas.</li>
+          </ul>
+          <div class="experience-tags"><span>Maquinaria industrial</span><span>Producción</span><span>Materias primas</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+    <section class="section achievements-section" id="achievements">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow" data-i18n="achievements.eyebrow">— LOGROS</span>
+            <h2 data-i18n="achievements.title">Logros con métricas.</h2>
+            <p data-i18n="achievements.subtitle">Resultados obtenidos con mi trabajo</p>
+          </div>
+        </div>
+        <div class="achievement-grid">
+          <article><span class="achievement-number">01</span><h3 data-i18n="achievements.a1">Supervisor</h3><p data-i18n="achievements.d1">60 Personas a mi cargo<br>2 Líneas de producción<br>8 Áreas operativas.</p></article>
+          <article><span class="achievement-number">02</span><h3 data-i18n="achievements.a2">Operativo</h3><p data-i18n="achievements.d2">+50 Herramientas con dominio de uso<br>(Manuales, Eléctricas y neumáticas,<br>Medición y Prueba, Corte y Conformado).</p></article>
+          <article><span class="achievement-number">03</span><h3 data-i18n="achievements.a3">Metodologías aplicadas</h3><p data-i18n="achievements.d3">4 herramientas implementadas en mi<br>sistema de trabajo (KPIs, Sistema Pull –<br>Push, 5s, Kaizen).</p></article>
+          <article><span class="achievement-number">04</span><h3 data-i18n="achievements.a4">Productividad</h3><p data-i18n="achievements.d4">40% de incremento en producción<br><br>80% de incremento en la productividad<br>de tareas.</p></article>
+          <article><span class="achievement-number">05</span><h3 data-i18n="achievements.a5">Químico</h3><p data-i18n="achievements.d5">+15 formulas desarrolladas<br>+20 sabores mejorados<br>35% de reducción de costos.</p></article>
+          <article><span class="achievement-number">06</span><h3 data-i18n="achievements.a6">Conocimientos en:</h3><p data-i18n="achievements.d6">+20 áreas (Ingeniería, Química,<br>Metalurgia, Mantenimiento,<br>Programación, Robótica,<br>Electromecánica, Tratamientos térmicos,<br>Estadística, Mejora continua, Etc).</p></article>
+        </div>
+      </div>
+    </section>
+
+<section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading"><div><span class="eyebrow" data-i18n="projects.eyebrow">— PROYECTOS</span><h2 data-i18n="projects.title">Proyectos de ingeniería destacados.</h2><p data-i18n="projects.subtitle">Proyectos personales enfocados a las áreas de aplicación en ingeniería.</p></div><span class="section-count">04 <small>CASE STUDIES</small></span></div>
+        <div class="project-track" id="projectTrack" aria-label="Proyectos"></div>
+        <div class="carousel-footer"><span id="carouselCounter">01 / 04</span><div><button id="prevProject" aria-label="Proyecto anterior">←</button><button id="nextProject" aria-label="Proyecto siguiente">→</button></div></div>
+      </div>
+    </section>
+
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow" data-i18n="education.eyebrow">— EDUCACIÓN</span>
+            <h2 data-i18n="education.title">Educación.</h2>
+            <p data-i18n="education.subtitle">Formación académica y desarrollo profesional.</p>
+          </div>
+        </div>
+
+        <div class="education-columns">
+          <div class="education-column courses-column">
+        <div class="education-subsection courses-subsection">
+          <div class="education-subheading">
+            <h3 data-i18n="education.coursesHeading">Cursos</h3>
+            <p data-i18n="education.coursesSubtitle">Capacitación técnica relevante para la industria</p>
+          </div>
+
+          <article class="education-card course-card">
+            <button class="education-mark certificate-trigger" type="button" aria-label="Ver vista previa y certificado de Core Tools" aria-haspopup="dialog" aria-controls="certificateModal" data-certificate="assets/certificates/lean-progress-core-tools.pdf" data-certificate-title="Certificado · Core Tools"><img class="certificate-thumbnail" src="assets/certificates/core-tools-preview.webp" alt="Vista previa del certificado de Core Tools"></button>
+            <div>
+              <span class="education-date">[2026]</span>
+              <h3 data-i18n="education.course1">Core Tools</h3>
+              <p data-i18n="education.course1meta">Lean Progress · DC3</p>
+            </div>
+          </article>
+
+          <article class="education-card course-card">
+            <button class="education-mark certificate-trigger" type="button" aria-label="Ver certificado de Introducción a Lean Six Sigma" aria-haspopup="dialog" aria-controls="certificateModal" data-certificate="assets/certificates/coursera-introduccion-lean-six-sigma.pdf" data-certificate-title="Certificado · Introducción a Lean Six Sigma">
+              <img class="certificate-thumbnail" src="assets/certificates/coursera-introduccion-lean-six-sigma.webp" alt="Vista previa del certificado de Introducción a Lean Six Sigma" loading="lazy">
+            </button>
+            <div>
+              <span class="education-date">[2026]</span>
+              <h3 data-i18n="education.course2">Introducción a Lean Six Sigma</h3>
+              <p data-i18n="education.course2meta">Tec de Monterrey · 482N4Z7Y9553</p>
+            </div>
+          </article>
+
+          <article class="education-card course-card">
+            <button class="education-mark certificate-trigger" type="button" aria-label="Ver certificado de Definición y Medición" aria-haspopup="dialog" aria-controls="certificateModal" data-certificate="assets/certificates/coursera-definicion-medicion.pdf" data-certificate-title="Certificado · Definición y Medición">
+              <img class="certificate-thumbnail" src="assets/certificates/coursera-definicion-medicion.webp" alt="Vista previa del certificado de Definición y Medición" loading="lazy">
+            </button>
+            <div>
+              <span class="education-date">[2026]</span>
+              <h3 data-i18n="education.course3">Definición y Medición</h3>
+              <p data-i18n="education.course3meta">Tec de Monterrey · FX8T96FE1HLX</p>
+            </div>
+          </article>
+
+          <article class="education-card course-card">
+            <button class="education-mark certificate-trigger" type="button" aria-label="Ver certificado de Analizar e incrementar — Parte 1" aria-haspopup="dialog" aria-controls="certificateModal" data-certificate="assets/certificates/coursera-analizar-incrementar-parte-1.pdf" data-certificate-title="Certificado · Analizar e incrementar — Parte 1">
+              <img class="certificate-thumbnail" src="assets/certificates/coursera-analizar-incrementar-parte-1.webp" alt="Vista previa del certificado de Analizar e incrementar - Parte 1" loading="lazy">
+            </button>
+            <div>
+              <span class="education-date">[2026]</span>
+              <h3 data-i18n="education.course4">Analizar e incrementar — Parte 1</h3>
+              <p data-i18n="education.course4meta">Tec de Monterrey · HQ7OW5ZZD0CT</p>
+            </div>
+          </article>
+        </div>
+          </div>
+          <div class="education-column academic-column">
+        <div class="education-subsection">
+          <div class="education-subheading">
+            <h3 data-i18n="education.academicHeading">Formación académica</h3>
+            <p data-i18n="education.academicSubtitle">Donde estudié</p>
+          </div>
+
+          <article class="education-card">
+            <div class="education-mark"><img src="assets/unam-logo.png" alt="Escudo de la Universidad Nacional Autónoma de México" class="education-logo"></div>
+            <div>
+              <span class="education-date">[2019–2025]</span>
+              <h3 data-i18n="education.degree">Licenciatura en Ingeniería Química Metalúrgica</h3>
+              <p data-i18n="education.university">Universidad Nacional Autónoma de México (UNAM) · Facultad de Química</p>
+              <small data-i18n="education.detail">Formación en metalurgia, ciencia de materiales, procesos industriales, química y caracterización de materiales.</small>
+            </div>
+          </article>
+        </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+<section class="section stack-section" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">— SKILLS</span><h2 data-i18n="stack.title">Competencias técnicas.</h2><p data-i18n="stack.subtitle">Herramientas y conocimientos para la calidad, el análisis de materiales y la mejora de procesos industriales.</p></div>
+        </div>
+        <div class="stack-list">
+          <article class="stack-row"><div class="stack-name"><b>01</b><span><strong data-i18n="stack.qtitle">Calidad y estándares</strong><small data-i18n="stack.qsub">Metodologías y sistemas de calidad</small></span></div><div class="tags"><span>APQP</span><span>PPAP</span><span>AMEF</span><span>MSA</span><span>SPC</span><span>Control Plan</span><span>CMM</span><span>IATF 16949</span></div><div class="evidence"><strong>Core Tools</strong><small data-i18n="stack.qev">Formación y aplicación de herramientas de calidad</small></div></article>
+          <article class="stack-row"><div class="stack-name"><b>02</b><span><strong data-i18n="stack.mtitle">Metalurgia y laboratorio</strong><small data-i18n="stack.msub">Caracterización de materiales</small></span></div><div class="tags"><span>Metalografía</span><span>SEM / EDS*</span><span>Rayos X</span><span>Vickers</span><span>Microestructura</span><span>Análisis de fallas</span></div><div class="evidence"><strong>Materials</strong><small data-i18n="stack.mev">Prácticas de laboratorio y caracterización</small></div></article>
+          <article class="stack-row"><div class="stack-name"><b>03</b><span><strong data-i18n="stack.dtitle">Datos y análisis estadístico</strong><small data-i18n="stack.dsub">Desempeño y capacidad de procesos</small></span></div><div class="tags"><span>Minitab</span><span>SPC</span><span>Cp / Cpk</span><span>Pp / Ppk</span><span>Excel</span><span>Power BI</span><span>SQL</span><span>DOE</span></div><div class="evidence"><strong>SPC</strong><small data-i18n="stack.dev">Análisis estadístico y toma de decisiones</small></div></article>
+          <article class="stack-row"><div class="stack-name"><b>04</b><span><strong data-i18n="stack.ptitle">Manufactura y procesos</strong><small data-i18n="stack.psub">Operaciones y mejora continua</small></span></div><div class="tags"><span>Lean</span><span>Six Sigma</span><span>5S</span><span>Kaizen</span><span>KPI</span><span>ISO 90001</span></div><div class="evidence"><strong data-i18n="stack.pmetric">Mejora</strong><small data-i18n="stack.pev">Supervisión de producción y optimización</small></div></article>
+          <article class="stack-row"><div class="stack-name"><b>05</b><span><strong data-i18n="stack.ctitle">CAD y software de ingeniería</strong><small data-i18n="stack.csub">Diseño y documentación técnica</small></span></div><div class="tags"><span>SolidWorks</span><span>AutoCAD</span><span>Fusion 360</span><span>Planos técnicos</span><span>ASME 14.5</span></div><div class="evidence"><strong>GD&amp;T</strong><small data-i18n="stack.cev">Interpretación de planos y tolerancias</small></div></article>
+        </div>
+</div>
+    </section>
+
+    <section class="section languages-section" id="languages">
+      <div class="container">
+        <div class="section-heading"><div><span class="eyebrow" data-i18n="languages.eyebrow">— IDIOMAS</span><h2 data-i18n="languages.title">Idiomas.</h2><p data-i18n="languages.subtitle">Competencias lingüísticas en entornos profesionales.</p></div></div>
+        <div class="language-grid">
+          <article><span class="language-flag"><img src="assets/flags/mexico.webp" alt="Bandera de México"></span><div><h3 data-i18n="languages.spanish">Español</h3><p data-i18n="languages.native">Nativo</p></div><strong>100%</strong></article>
+          <article><span class="language-flag"><img src="assets/flags/usa.webp" alt="Bandera de Estados Unidos"></span><div><h3 data-i18n="languages.english">Inglés</h3><p data-i18n="languages.b2">Intermedio alto · B2</p></div><strong>B2</strong></article>
+          <article><span class="language-flag"><img src="assets/flags/china.svg" alt="Bandera de China"></span><div><h3 data-i18n="languages.chinese">Chino mandarín</h3><p data-i18n="languages.hsk">Básico · HSK 1</p></div><strong>HSK 1</strong></article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- Contact section: visual layout based on reference 2, with the content from reference 1. -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="contact-panel">
+        <div class="contact-content">
+          <span class="eyebrow" data-i18n="contact.eyebrow">— HABLEMOS</span>
+          <h2 data-i18n="contact.title">Hablemos.</h2>
+          <p data-i18n="contact.description">Escríbeme por correo o por LinkedIn. También puedes descargar mi CV y mi carta de presentación en PDF.</p>
+          <div class="contact-actions">
+            <a class="contact-email-button" id="contactEmailLink" href="mailto:yoltic24@icloud.com" aria-label="Escribir un correo a yoltic24@icloud.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m4 7 8 6 8-6"></path></svg>
+              <span id="contactEmail">yoltic24@icloud.com</span>
+              <span class="copy-indicator" aria-hidden="true">↗</span>
+            </a>
+            <a class="contact-linkedin" href="https://www.linkedin.com/in/yoltic-sanchez/" target="_blank" rel="noopener noreferrer"><img src="assets/linkedin.png" alt="LinkedIn" class="linkedin-logo contact-linkedin-logo"></a>
+            <div class="contact-downloads">
+              <div class="cv-dropdown contact-cv-dropdown" data-dropdown>
+                <button class="contact-download dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+                  <span class="download-icon" aria-hidden="true"><svg class="download-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16"/></svg></span>
+                  <span data-i18n="contact.cv">Descargar CV</span>
+                  <span class="dropdown-chevron" aria-hidden="true">⌄</span>
+                </button>
+                <div class="cv-dropdown-menu document-dropdown-menu" role="menu">
+          <a role="menuitem" data-document-language="es" href="assets/documents/CV-Yoltic-Sanchez-2026-ES.pdf" download>
+            <span class="pdf-file-icon" aria-hidden="true">PDF</span>
+            <span><strong>CV</strong><small>CV Yoltic Sánchez 2026 (esp).pdf</small></span>
+          </a>
+          <a role="menuitem" data-document-language="es" href="assets/documents/Carta-Yoltic-Sanchez-2026-ES.pdf" download>
+            <span class="pdf-file-icon" aria-hidden="true">PDF</span>
+            <span><strong>Carta</strong><small>Carta - Yoltic Sánchez 2026 (esp).pdf</small></span>
+          </a>
+          <a role="menuitem" data-document-language="en" href="assets/documents/CV-Yoltic-Sanchez-2026-EN.pdf" download>
+            <span class="pdf-file-icon" aria-hidden="true">PDF</span>
+            <span><strong>Resume</strong><small>CV Yoltic Sánchez 2026 (eng).pdf</small></span>
+          </a>
+          <a role="menuitem" data-document-language="en" href="assets/documents/Carta-Yoltic-Sanchez-2026-EN.pdf" download>
+            <span class="pdf-file-icon" aria-hidden="true">PDF</span>
+            <span><strong>Cover letter</strong><small>Cover Letter - Yoltic Sánchez 2026.pdf</small></span>
+          </a>
+        </div>
+              </div>
+              <a class="contact-whatsapp" href="https://wa.me/525540789975" target="_blank" rel="noopener noreferrer" aria-label="Abrir chat de WhatsApp con Yoltic">
+                <img src="assets/whatsapp-logo.webp" alt="" class="contact-whatsapp-logo">
+                <span>WhatsApp</span>
+                <span class="contact-whatsapp-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+</div>
+    </div>
+  </section>
+  <footer><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">YS</span><span>Yoltic Sánchez</span></a><p data-i18n="footer">Ingeniero Químico Metalúrgico · Calidad · Manufactura</p><small>© <span id="year"></span> Yoltic Alberto Sánchez</small></div></footer>
+
+
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="closeModal" aria-label="Cerrar">×</button><div id="modalContent"></div></section></div>
+
+  <div class="certificate-backdrop" id="certificateModal" aria-hidden="true">
+    <section class="certificate-dialog" role="dialog" aria-modal="true" aria-labelledby="certificateTitle">
+      <header class="certificate-dialog__header">
+        <div>
+          <span class="certificate-dialog__eyebrow">DOCUMENTO ACADÉMICO</span>
+          <h2 id="certificateTitle">Certificado</h2>
+        </div>
+        <button class="certificate-close" type="button" aria-label="Cerrar certificado">×</button>
+      </header>
+      <div class="certificate-viewer">
+        <iframe
+          id="certificateFrame"
+          src="about:blank"
+          title="Vista del certificado seleccionado"
+          loading="lazy">
+        </iframe>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
